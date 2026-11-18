@@ -3,6 +3,8 @@
 Účinné od 4. května 2026
 {: datetime="2026-05-04" }
 
+<a class="link-next-pn" href="https://www.mozilla.org/privacy/firefox/next">Aktualizujeme naše Prohlášení o ochraně osobních údajů. Kliknutím sem zobrazíte novou verzi.</a>
+
 ## Ve společnosti Mozilla věříme, že ochrana osobních údajů je základem pro zdravý internet.
 
 Proto vytváříme Firefox a veškeré naše produkty tak, abyste měli větší kontrolu nad informacemi, které sdílíte online, a informacemi, které sdílíte s námi. V tomto oznámení o ochraně osobních údajů vysvětlujeme, jaké údaje zpracováváme, jak je zpracováváni a k jakým účelům. Následně vysvětlujeme, jak můžete uplatnit své volby ohledně našeho způsobu zpracování vašich informací.
