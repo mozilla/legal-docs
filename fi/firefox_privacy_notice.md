@@ -3,6 +3,8 @@
 Voimassa 4.5.2026 alkaen
 {: datetime="2026-05-04" }
 
+<a class="link-next-pn" href="https://www.mozilla.org/privacy/firefox/next">Päivitämme tietosuojaselostettamme. Napsauta tästä nähdäksesi uuden version.</a>
+
 ## Me Mozilla-yhteisön jäsenet uskomme, että yksityisyys on terveen internetin peruspilari.
 
 Tästä syystä Firefox ja kaikki muutkin tuotteemme on suunniteltu tarjoamaan sinulle työkalut, joiden avulla pystyt hallitsemaan verkossa luovuttamiasi sekä kanssamme jakamiasi tietoja tehokkaasti. Tämä tietosuojaseloste selventää, mitä tietoja käsittelemme, miten käsittelemme niitä ja mihin tarkoituksiin tietoja käytetään. Tämän jälkeen selitämme, miten voit tehdä valintoja tietojesi käsittelyyn liittyen.

@@ -3,6 +3,8 @@
 Data wejścia w życie: 4 maja 2026 r.
 {: datetime="2026-05-04" }
 
+<a class="link-next-pn" href="https://www.mozilla.org/privacy/firefox/next">Aktualizujemy nasze Zasady prywatności. Kliknij tutaj, aby zobaczyć nową wersję.</a>
+
 ## W firmie Mozilla wierzymy, że prywatność ma fundamentalne znaczenie dla zdrowego Internetu
 
 Dlatego właśnie tworzymy przeglądarkę Firefox i wszystkie nasze produkty, aby zapewnić użytkownikom większą kontrolę nad informacjami, które udostępniają online, oraz informacjami, które są nam udostępniane. W niniejszej Zasadach prywatności wyjaśniamy, jakie dane przetwarzamy, w jaki sposób je przetwarzamy i w jakich celach. Następnie wyjaśniamy, w jaki sposób użytkownik może dokonać wyboru sposobu przetwarzania przez nas jego danych.
