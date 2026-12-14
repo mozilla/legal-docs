@@ -3,6 +3,8 @@
 Yürürlük Tarihi: 4 Mayıs 2026 Pazartesi
 {: datetime="2026-05-04" }
 
+<a class="link-next-pn" href="https://www.mozilla.org/privacy/firefox/next">Gizlilik Bildirimimizi güncelliyoruz. Yeni sürümü görmek için buraya tıklayın.</a>
+
 ## Mozilla'da gizliliğin sağlıklı bir internet deneyiminin temel ilkesi olduğuna inanırız
 
 Bu nedenle Firefox’u ve tüm ürünlerimizi, çevrimiçi olarak ve bizimle paylaştığınız bilgiler üzerindeki kontrolünüzü artıracak şekilde geliştiririz. Bu Gizlilik Bildiriminde, hangi verileri nasıl ve hangi amaçlarla işlediğimizi açıklıyoruz. Ardından, bilgilerinizi işleme şeklimizle ilgili seçeneklerinizi nasıl kullanabileceğinizi belirtiyoruz.
